@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>L'Or du Gâteaux — Spécialités</title>
+  <link rel="icon" href="lor_du_gateaux_logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-left">
+      <a href="index.html"><img src="lor_du_gateaux_logo.png" class="logo" alt="L'Or du Gâteaux"></a>
+      <div class="brand-text"><div class="name">L'Or du Gâteaux</div></div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="products.html">Spécialités</a>
+      <a href="cart.html">Panier (<span id="cart-count">0</span>)</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <button id="btn-fr" class="lang-btn">FR</button>
+      <button id="btn-ar" class="lang-btn">ع</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="products">
+      <h1 data-fr="Nos spécialités" data-ar="تخصصاتنا">Nos spécialités</h1>
+    
+          <a href="salee.html" class="btn">Voir les Salés</a>
+  </div>
+</section>
+
+      <div class="grid" id="products-grid">
+        <!-- Produit template: remplis photo, nom, price -->
+        <article class="card product" data-id="p1" data-name-fr="كعب غزال" data-name-ar="كعب غزال" data-price="30">
+          <div id="p1-photo" class="photo-placeholder">[photo كعب غزال]</div>
+          <h3>كعب غزال</h3>
+          <p class="price">30 DH</p>
+          <div class="card-actions">
+            <button class="add-cart" data-id="p1">Ajouter au panier</button>
+          </div>
+        </article>
+
+        <article class="card product" data-id="p2" data-name-fr="غريبة" data-name-ar="غريبة" data-price="20">
+          <div id="p2-photo" class="photo-placeholder">[photo غريبة]</div>
+          <h3>غريبة</h3>
+          <p class="price">20 DH</p>
+          <div class="card-actions">
+            <button class="add-cart" data-id="p2">Ajouter au panier</button>
+          </div>
+        </article>
+
+        <article class="card product" data-id="p3" data-name-fr="الكعك" data-name-ar="الكعك" data-price="25">
+          <div id="p3-photo" class="photo-placeholder">[photo الكعك]</div>
+          <h3>الكعك</h3>
+          <p class="price">25 DH</p>
+          <div class="card-actions">
+            <button class="add-cart" data-id="p3">Ajouter au panier</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© L'Or du Gâteaux</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

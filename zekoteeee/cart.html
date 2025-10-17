@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>L'Or du Gâteaux — Panier</title>
+  <link rel="icon" href="lor_du_gateaux_logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-left"><a href="index.html"><img src="lor_du_gateaux_logo.png" class="logo"></a></div>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="products.html">Spécialités</a>
+      <a href="cart.html">Panier (<span id="cart-count">0</span>)</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <button id="btn-fr" class="lang-btn">FR</button><button id="btn-ar" class="lang-btn">ع</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="cart">
+      <h1 data-fr="Votre panier" data-ar="سلتك">Votre panier</h1>
+
+      <div id="cart-contents"></div>
+
+      <div id="cart-summary" style="display:none;" class="cart-summary">
+        <p data-fr="Total" data-ar="المجموع">Total: <strong id="cart-total">0</strong> DH</p>
+        <div class="cart-buttons">
+          <button id="clear-cart" class="btn-ghost" data-fr="Vider le panier" data-ar="إفراغ السلة">Vider le panier</button>
+          <button id="checkout" class="btn-primary" data-fr="Commander via WhatsApp" data-ar="الطلب عبر واتساب">Commander via WhatsApp</button>
+        </div>
+      </div>
+
+      <p id="empty-note" data-fr="Le panier est vide." data-ar="السلة فارغة.">Le panier est vide.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© L'Or du Gâteaux</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
